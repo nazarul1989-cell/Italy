@@ -1,0 +1,21 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+lang ms 0.9274569749832153
+[  3.40- 10.12]  Kau bayangkan kalau di Malaysia, ambulan datang naik kereta, polis datang naik motor, lori datang hantar barang
+[ 10.12- 13.96]  Tapi kalau di Venice, semua benda ini menggunakan bot
+[ 15.02- 19.96]  Ini sebabnya Venice ini antara bandar yang paling unik dan bersejarah di dunia
+[ 19.96- 24.64]  Pertama, di sini tak ada kereta yang bergerak, semuanya pakai bot
+[ 24.64- 32.34]  Kedua, kalau korang nak naik pengantaraan, mereka ada vaporator, lebih kurang seperti bas repik KL di Malaysia
+[ 32.34- 34.82]  Tetapi versi atas air
+[ 34.82- 39.48]  Korang naik bot, turun ke stesen yang dipanggil water bus stop
+[ 39.48- 43.42]  Ketiga, kalau ada kecemasan, ambulan pun datang menggunakan bot
+[ 43.42- 45.96]  Polis pun ada bot dia sendiri
+[ 45.96- 52.12]  Malah bomba pun, kalau dia datang untuk operasi kebakaran dan menyelamat pun guna bot
+[ 52.12- 59.56]  Yang keempat, kalau nak hantar barang ke restoran ataupun hotel, bot lah jadi pota korang
+[ 59.56- 64.76]  So, memang tak ada pota yang menaiki, yang jalan kaki
+[ 64.76- 69.44]  Yang kelima, kalau korang nak pengalaman romantik, ada gondola
+[ 69.44- 74.12]  Tapi ingat gondola ini bukan mengangkutan awam, tapi lebih kepada pelancungan
+[ 74.66- 80.48]  Jadi, kau boleh bayangkan, bila bangun pagi, buka tingkap, tengok atas air penuh dengan bot
+[ 80.48- 84.48]  Dia tak macam kat Malaysia, penuh dengan jalan raya yang sesak
+[ 85.72- 88.48]  Sebab itulah, travel ini bukan sekadar nak tengok bangunan
+[ 89.28- 92.90]  Tapi kita kena tengok bagaimana kehidupan di negara lain
+[ 95.42- 96.04]  Assalamualaikum

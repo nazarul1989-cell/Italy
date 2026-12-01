@@ -1,0 +1,1104 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.28,
+  "text": " Kalian bayangkan, kalau dekat Malaysia, ambulans datang naik kereta, polis datang naik motor, lori datang hantar barang.",
+  "words": [
+   {
+    "w": " Kalian",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": " bayangkan,",
+    "s": 0.36,
+    "e": 0.86
+   },
+   {
+    "w": " kalau",
+    "s": 0.88,
+    "e": 1.06
+   },
+   {
+    "w": " dekat",
+    "s": 1.06,
+    "e": 1.26
+   },
+   {
+    "w": " Malaysia,",
+    "s": 1.26,
+    "e": 1.78
+   },
+   {
+    "w": " ambulans",
+    "s": 2.06,
+    "e": 2.3
+   },
+   {
+    "w": " datang",
+    "s": 2.3,
+    "e": 2.52
+   },
+   {
+    "w": " naik",
+    "s": 2.52,
+    "e": 2.7
+   },
+   {
+    "w": " kereta,",
+    "s": 2.7,
+    "e": 3.18
+   },
+   {
+    "w": " polis",
+    "s": 3.4,
+    "e": 3.6
+   },
+   {
+    "w": " datang",
+    "s": 3.6,
+    "e": 4.02
+   },
+   {
+    "w": " naik",
+    "s": 4.02,
+    "e": 4.14
+   },
+   {
+    "w": " motor,",
+    "s": 4.14,
+    "e": 4.56
+   },
+   {
+    "w": " lori",
+    "s": 4.82,
+    "e": 5.1
+   },
+   {
+    "w": " datang",
+    "s": 5.1,
+    "e": 5.56
+   },
+   {
+    "w": " hantar",
+    "s": 5.56,
+    "e": 5.84
+   },
+   {
+    "w": " barang.",
+    "s": 5.84,
+    "e": 6.28
+   }
+  ]
+ },
+ {
+  "start": 6.38,
+  "end": 10.06,
+  "text": " Tapi kalau dekat Venice, Italy, semua benda ini menggunakan boat.",
+  "words": [
+   {
+    "w": " Tapi",
+    "s": 6.38,
+    "e": 6.56
+   },
+   {
+    "w": " kalau",
+    "s": 6.56,
+    "e": 6.76
+   },
+   {
+    "w": " dekat",
+    "s": 6.76,
+    "e": 6.96
+   },
+   {
+    "w": " Venice,",
+    "s": 6.96,
+    "e": 7.26
+   },
+   {
+    "w": " Italy,",
+    "s": 7.38,
+    "e": 7.72
+   },
+   {
+    "w": " semua",
+    "s": 8.0,
+    "e": 8.08
+   },
+   {
+    "w": " benda",
+    "s": 8.08,
+    "e": 8.46
+   },
+   {
+    "w": " ini",
+    "s": 8.46,
+    "e": 9.06
+   },
+   {
+    "w": " menggunakan",
+    "s": 9.06,
+    "e": 9.7
+   },
+   {
+    "w": " boat.",
+    "s": 9.7,
+    "e": 10.06
+   }
+  ]
+ },
+ {
+  "start": 10.8,
+  "end": 15.74,
+  "text": " Pelik kan? Ini sebabnya Venice ini antara bandar yang paling unik dan bersejarah dekat dunia.",
+  "words": [
+   {
+    "w": " Pelik",
+    "s": 10.8,
+    "e": 10.94
+   },
+   {
+    "w": " kan?",
+    "s": 10.94,
+    "e": 11.08
+   },
+   {
+    "w": " Ini",
+    "s": 11.34,
+    "e": 11.52
+   },
+   {
+    "w": " sebabnya",
+    "s": 11.52,
+    "e": 11.94
+   },
+   {
+    "w": " Venice",
+    "s": 11.94,
+    "e": 12.24
+   },
+   {
+    "w": " ini",
+    "s": 12.24,
+    "e": 12.72
+   },
+   {
+    "w": " antara",
+    "s": 12.72,
+    "e": 13.22
+   },
+   {
+    "w": " bandar",
+    "s": 13.22,
+    "e": 13.54
+   },
+   {
+    "w": " yang",
+    "s": 13.54,
+    "e": 13.72
+   },
+   {
+    "w": " paling",
+    "s": 13.72,
+    "e": 13.94
+   },
+   {
+    "w": " unik",
+    "s": 13.94,
+    "e": 14.22
+   },
+   {
+    "w": " dan",
+    "s": 14.22,
+    "e": 14.56
+   },
+   {
+    "w": " bersejarah",
+    "s": 14.56,
+    "e": 15.26
+   },
+   {
+    "w": " dekat",
+    "s": 15.26,
+    "e": 15.44
+   },
+   {
+    "w": " dunia.",
+    "s": 15.44,
+    "e": 15.74
+   }
+  ]
+ },
+ {
+  "start": 15.82,
+  "end": 19.88,
+  "text": " Pertama, dekat sini tak ada kereta yang bergerak. Semuanya pakai boat.",
+  "words": [
+   {
+    "w": " Pertama,",
+    "s": 15.82,
+    "e": 16.18
+   },
+   {
+    "w": " dekat",
+    "s": 16.3,
+    "e": 16.48
+   },
+   {
+    "w": " sini",
+    "s": 16.48,
+    "e": 16.68
+   },
+   {
+    "w": " tak",
+    "s": 16.68,
+    "e": 16.86
+   },
+   {
+    "w": " ada",
+    "s": 16.86,
+    "e": 17.02
+   },
+   {
+    "w": " kereta",
+    "s": 17.02,
+    "e": 17.54
+   },
+   {
+    "w": " yang",
+    "s": 17.54,
+    "e": 17.86
+   },
+   {
+    "w": " bergerak.",
+    "s": 17.86,
+    "e": 18.5
+   },
+   {
+    "w": " Semuanya",
+    "s": 18.92,
+    "e": 19.18
+   },
+   {
+    "w": " pakai",
+    "s": 19.18,
+    "e": 19.48
+   },
+   {
+    "w": " boat.",
+    "s": 19.48,
+    "e": 19.88
+   }
+  ]
+ },
+ {
+  "start": 20.24,
+  "end": 24.3,
+  "text": " Yang kedua, kalau kalian nak naik dengan tawam, mereka ada vaporator.",
+  "words": [
+   {
+    "w": " Yang",
+    "s": 20.24,
+    "e": 20.46
+   },
+   {
+    "w": " kedua,",
+    "s": 20.46,
+    "e": 20.86
+   },
+   {
+    "w": " kalau",
+    "s": 21.06,
+    "e": 21.24
+   },
+   {
+    "w": " kalian",
+    "s": 21.24,
+    "e": 21.62
+   },
+   {
+    "w": " nak",
+    "s": 21.62,
+    "e": 21.92
+   },
+   {
+    "w": " naik",
+    "s": 21.92,
+    "e": 22.24
+   },
+   {
+    "w": " dengan",
+    "s": 22.24,
+    "e": 22.52
+   },
+   {
+    "w": " tawam,",
+    "s": 22.52,
+    "e": 22.96
+   },
+   {
+    "w": " mereka",
+    "s": 23.08,
+    "e": 23.34
+   },
+   {
+    "w": " ada",
+    "s": 23.34,
+    "e": 23.54
+   },
+   {
+    "w": " vaporator.",
+    "s": 23.54,
+    "e": 24.3
+   }
+  ]
+ },
+ {
+  "start": 24.68,
+  "end": 29.4,
+  "text": " Lebih kurang macam bus rapid KL kat Malaysia, tetapi versi atas air.",
+  "words": [
+   {
+    "w": " Lebih",
+    "s": 24.68,
+    "e": 24.84
+   },
+   {
+    "w": " kurang",
+    "s": 24.84,
+    "e": 25.02
+   },
+   {
+    "w": " macam",
+    "s": 25.02,
+    "e": 25.56
+   },
+   {
+    "w": " bus",
+    "s": 25.56,
+    "e": 25.78
+   },
+   {
+    "w": " rapid",
+    "s": 25.78,
+    "e": 26.1
+   },
+   {
+    "w": " KL",
+    "s": 26.1,
+    "e": 26.44
+   },
+   {
+    "w": " kat",
+    "s": 26.44,
+    "e": 26.68
+   },
+   {
+    "w": " Malaysia,",
+    "s": 26.68,
+    "e": 27.14
+   },
+   {
+    "w": " tetapi",
+    "s": 27.94,
+    "e": 28.32
+   },
+   {
+    "w": " versi",
+    "s": 28.32,
+    "e": 28.8
+   },
+   {
+    "w": " atas",
+    "s": 28.8,
+    "e": 29.12
+   },
+   {
+    "w": " air.",
+    "s": 29.12,
+    "e": 29.4
+   }
+  ]
+ },
+ {
+  "start": 29.4,
+  "end": 33.78,
+  "text": " Korang naik boat, turun dekat stasiun yang dipanggil water bus stop.",
+  "words": [
+   {
+    "w": " Korang",
+    "s": 29.4,
+    "e": 30.32
+   },
+   {
+    "w": " naik",
+    "s": 30.32,
+    "e": 30.62
+   },
+   {
+    "w": " boat,",
+    "s": 30.62,
+    "e": 30.86
+   },
+   {
+    "w": " turun",
+    "s": 31.3,
+    "e": 31.64
+   },
+   {
+    "w": " dekat",
+    "s": 31.64,
+    "e": 31.82
+   },
+   {
+    "w": " stasiun",
+    "s": 31.82,
+    "e": 32.3
+   },
+   {
+    "w": " yang",
+    "s": 32.3,
+    "e": 32.46
+   },
+   {
+    "w": " dipanggil",
+    "s": 32.46,
+    "e": 32.72
+   },
+   {
+    "w": " water",
+    "s": 32.72,
+    "e": 33.06
+   },
+   {
+    "w": " bus",
+    "s": 33.06,
+    "e": 33.36
+   },
+   {
+    "w": " stop.",
+    "s": 33.36,
+    "e": 33.78
+   }
+  ]
+ },
+ {
+  "start": 34.28,
+  "end": 37.52,
+  "text": " Yang ketiga, kalau ada kecemasan, ambulan pun datang menggunakan boat.",
+  "words": [
+   {
+    "w": " Yang",
+    "s": 34.28,
+    "e": 34.38
+   },
+   {
+    "w": " ketiga,",
+    "s": 34.38,
+    "e": 34.64
+   },
+   {
+    "w": " kalau",
+    "s": 34.78,
+    "e": 34.82
+   },
+   {
+    "w": " ada",
+    "s": 34.82,
+    "e": 34.98
+   },
+   {
+    "w": " kecemasan,",
+    "s": 34.98,
+    "e": 35.64
+   },
+   {
+    "w": " ambulan",
+    "s": 35.84,
+    "e": 36.22
+   },
+   {
+    "w": " pun",
+    "s": 36.22,
+    "e": 36.42
+   },
+   {
+    "w": " datang",
+    "s": 36.42,
+    "e": 36.78
+   },
+   {
+    "w": " menggunakan",
+    "s": 36.78,
+    "e": 37.16
+   },
+   {
+    "w": " boat.",
+    "s": 37.16,
+    "e": 37.52
+   }
+  ]
+ },
+ {
+  "start": 38.2,
+  "end": 45.84,
+  "text": " Polis pun ada lah, boat dia sendiri. Malah bomba pun, kalau dia datang untuk operasi kebakaran dan menyelamat pun guna boat.",
+  "words": [
+   {
+    "w": " Polis",
+    "s": 38.2,
+    "e": 38.46
+   },
+   {
+    "w": " pun",
+    "s": 38.46,
+    "e": 38.64
+   },
+   {
+    "w": " ada",
+    "s": 38.64,
+    "e": 38.94
+   },
+   {
+    "w": " lah,",
+    "s": 38.94,
+    "e": 39.12
+   },
+   {
+    "w": " boat",
+    "s": 39.18,
+    "e": 39.3
+   },
+   {
+    "w": " dia",
+    "s": 39.3,
+    "e": 39.54
+   },
+   {
+    "w": " sendiri.",
+    "s": 39.54,
+    "e": 39.8
+   },
+   {
+    "w": " Malah",
+    "s": 40.04,
+    "e": 40.32
+   },
+   {
+    "w": " bomba",
+    "s": 40.32,
+    "e": 40.78
+   },
+   {
+    "w": " pun,",
+    "s": 40.78,
+    "e": 41.52
+   },
+   {
+    "w": " kalau",
+    "s": 42.02,
+    "e": 42.52
+   },
+   {
+    "w": " dia",
+    "s": 42.52,
+    "e": 42.76
+   },
+   {
+    "w": " datang",
+    "s": 42.76,
+    "e": 43.14
+   },
+   {
+    "w": " untuk",
+    "s": 43.14,
+    "e": 43.32
+   },
+   {
+    "w": " operasi",
+    "s": 43.32,
+    "e": 43.7
+   },
+   {
+    "w": " kebakaran",
+    "s": 43.7,
+    "e": 44.32
+   },
+   {
+    "w": " dan",
+    "s": 44.32,
+    "e": 44.52
+   },
+   {
+    "w": " menyelamat",
+    "s": 44.52,
+    "e": 45.02
+   },
+   {
+    "w": " pun",
+    "s": 45.02,
+    "e": 45.26
+   },
+   {
+    "w": " guna",
+    "s": 45.26,
+    "e": 45.54
+   },
+   {
+    "w": " boat.",
+    "s": 45.54,
+    "e": 45.84
+   }
+  ]
+ },
+ {
+  "start": 46.04,
+  "end": 52.74,
+  "text": " Yang keempat, kalau nak hantar barang ke restoran ataupun hotel, boat lah jadi pota korang.",
+  "words": [
+   {
+    "w": " Yang",
+    "s": 46.04,
+    "e": 46.26
+   },
+   {
+    "w": " keempat,",
+    "s": 46.26,
+    "e": 46.72
+   },
+   {
+    "w": " kalau",
+    "s": 46.9,
+    "e": 47.8
+   },
+   {
+    "w": " nak",
+    "s": 47.8,
+    "e": 48.14
+   },
+   {
+    "w": " hantar",
+    "s": 48.14,
+    "e": 48.38
+   },
+   {
+    "w": " barang",
+    "s": 48.38,
+    "e": 48.68
+   },
+   {
+    "w": " ke",
+    "s": 48.68,
+    "e": 48.82
+   },
+   {
+    "w": " restoran",
+    "s": 48.82,
+    "e": 49.36
+   },
+   {
+    "w": " ataupun",
+    "s": 49.36,
+    "e": 49.74
+   },
+   {
+    "w": " hotel,",
+    "s": 49.74,
+    "e": 50.34
+   },
+   {
+    "w": " boat",
+    "s": 51.22,
+    "e": 51.32
+   },
+   {
+    "w": " lah",
+    "s": 51.32,
+    "e": 51.46
+   },
+   {
+    "w": " jadi",
+    "s": 51.46,
+    "e": 51.66
+   },
+   {
+    "w": " pota",
+    "s": 51.66,
+    "e": 52.1
+   },
+   {
+    "w": " korang.",
+    "s": 52.1,
+    "e": 52.74
+   }
+  ]
+ },
+ {
+  "start": 53.12,
+  "end": 56.5,
+  "text": " Yang kelima, kalau korang nak pengalaman romantik, ada gondola.",
+  "words": [
+   {
+    "w": " Yang",
+    "s": 53.12,
+    "e": 53.28
+   },
+   {
+    "w": " kelima,",
+    "s": 53.28,
+    "e": 53.5
+   },
+   {
+    "w": " kalau",
+    "s": 53.54,
+    "e": 53.72
+   },
+   {
+    "w": " korang",
+    "s": 53.72,
+    "e": 54.3
+   },
+   {
+    "w": " nak",
+    "s": 54.3,
+    "e": 54.42
+   },
+   {
+    "w": " pengalaman",
+    "s": 54.42,
+    "e": 54.72
+   },
+   {
+    "w": " romantik,",
+    "s": 54.72,
+    "e": 55.32
+   },
+   {
+    "w": " ada",
+    "s": 55.94,
+    "e": 56.1
+   },
+   {
+    "w": " gondola.",
+    "s": 56.1,
+    "e": 56.5
+   }
+  ]
+ },
+ {
+  "start": 56.5,
+  "end": 61.32,
+  "text": " Tapi ingat gondola ini bukan pengangkutan awam tapi lebih kepada pelancongan.",
+  "words": [
+   {
+    "w": " Tapi",
+    "s": 56.5,
+    "e": 57.16
+   },
+   {
+    "w": " ingat",
+    "s": 57.16,
+    "e": 57.36
+   },
+   {
+    "w": " gondola",
+    "s": 57.36,
+    "e": 57.7
+   },
+   {
+    "w": " ini",
+    "s": 57.7,
+    "e": 57.86
+   },
+   {
+    "w": " bukan",
+    "s": 57.86,
+    "e": 58.04
+   },
+   {
+    "w": " pengangkutan",
+    "s": 58.04,
+    "e": 58.52
+   },
+   {
+    "w": " awam",
+    "s": 58.52,
+    "e": 59.02
+   },
+   {
+    "w": " tapi",
+    "s": 59.02,
+    "e": 59.4
+   },
+   {
+    "w": " lebih",
+    "s": 59.4,
+    "e": 59.9
+   },
+   {
+    "w": " kepada",
+    "s": 59.9,
+    "e": 60.54
+   },
+   {
+    "w": " pelancongan.",
+    "s": 60.54,
+    "e": 61.32
+   }
+  ]
+ },
+ {
+  "start": 61.52,
+  "end": 67.18,
+  "text": " Jadi kalau boleh bayangkan, bila bangun pagi, buka tingkap, tengok atas air penuh dengan ambut.",
+  "words": [
+   {
+    "w": " Jadi",
+    "s": 61.52,
+    "e": 61.6
+   },
+   {
+    "w": " kalau",
+    "s": 61.6,
+    "e": 61.72
+   },
+   {
+    "w": " boleh",
+    "s": 61.72,
+    "e": 61.98
+   },
+   {
+    "w": " bayangkan,",
+    "s": 61.98,
+    "e": 62.78
+   },
+   {
+    "w": " bila",
+    "s": 62.86,
+    "e": 63.0
+   },
+   {
+    "w": " bangun",
+    "s": 63.0,
+    "e": 63.26
+   },
+   {
+    "w": " pagi,",
+    "s": 63.26,
+    "e": 63.7
+   },
+   {
+    "w": " buka",
+    "s": 63.82,
+    "e": 63.98
+   },
+   {
+    "w": " tingkap,",
+    "s": 63.98,
+    "e": 64.46
+   },
+   {
+    "w": " tengok",
+    "s": 64.78,
+    "e": 65.46
+   },
+   {
+    "w": " atas",
+    "s": 65.46,
+    "e": 65.82
+   },
+   {
+    "w": " air",
+    "s": 65.82,
+    "e": 66.04
+   },
+   {
+    "w": " penuh",
+    "s": 66.04,
+    "e": 66.42
+   },
+   {
+    "w": " dengan",
+    "s": 66.42,
+    "e": 66.68
+   },
+   {
+    "w": " ambut.",
+    "s": 66.68,
+    "e": 67.18
+   }
+  ]
+ },
+ {
+  "start": 67.68,
+  "end": 71.14,
+  "text": " Dia tak macam kat Malaysia, penuh dengan jalan raya yang sesak.",
+  "words": [
+   {
+    "w": " Dia",
+    "s": 67.68,
+    "e": 67.74
+   },
+   {
+    "w": " tak",
+    "s": 67.74,
+    "e": 67.84
+   },
+   {
+    "w": " macam",
+    "s": 67.84,
+    "e": 68.0
+   },
+   {
+    "w": " kat",
+    "s": 68.0,
+    "e": 68.14
+   },
+   {
+    "w": " Malaysia,",
+    "s": 68.14,
+    "e": 68.6
+   },
+   {
+    "w": " penuh",
+    "s": 68.74,
+    "e": 69.02
+   },
+   {
+    "w": " dengan",
+    "s": 69.02,
+    "e": 69.88
+   },
+   {
+    "w": " jalan",
+    "s": 69.88,
+    "e": 70.1
+   },
+   {
+    "w": " raya",
+    "s": 70.1,
+    "e": 70.4
+   },
+   {
+    "w": " yang",
+    "s": 70.4,
+    "e": 70.56
+   },
+   {
+    "w": " sesak.",
+    "s": 70.56,
+    "e": 71.14
+   }
+  ]
+ },
+ {
+  "start": 71.3,
+  "end": 77.8,
+  "text": " Sebab itulah, travel ini bukan sekadar nak tengok bangunan tapi kita kena tengok bagaimana kehidupan di negara lain.",
+  "words": [
+   {
+    "w": " Sebab",
+    "s": 71.3,
+    "e": 71.66
+   },
+   {
+    "w": " itulah,",
+    "s": 71.66,
+    "e": 71.98
+   },
+   {
+    "w": " travel",
+    "s": 72.28,
+    "e": 72.4
+   },
+   {
+    "w": " ini",
+    "s": 72.4,
+    "e": 72.64
+   },
+   {
+    "w": " bukan",
+    "s": 72.64,
+    "e": 72.86
+   },
+   {
+    "w": " sekadar",
+    "s": 72.86,
+    "e": 73.36
+   },
+   {
+    "w": " nak",
+    "s": 73.36,
+    "e": 73.52
+   },
+   {
+    "w": " tengok",
+    "s": 73.52,
+    "e": 73.74
+   },
+   {
+    "w": " bangunan",
+    "s": 73.74,
+    "e": 74.36
+   },
+   {
+    "w": " tapi",
+    "s": 74.36,
+    "e": 75.06
+   },
+   {
+    "w": " kita",
+    "s": 75.06,
+    "e": 75.52
+   },
+   {
+    "w": " kena",
+    "s": 75.52,
+    "e": 75.66
+   },
+   {
+    "w": " tengok",
+    "s": 75.66,
+    "e": 76.0
+   },
+   {
+    "w": " bagaimana",
+    "s": 76.0,
+    "e": 76.36
+   },
+   {
+    "w": " kehidupan",
+    "s": 76.36,
+    "e": 77.06
+   },
+   {
+    "w": " di",
+    "s": 77.06,
+    "e": 77.14
+   },
+   {
+    "w": " negara",
+    "s": 77.14,
+    "e": 77.5
+   },
+   {
+    "w": " lain.",
+    "s": 77.5,
+    "e": 77.8
+   }
+  ]
+ },
+ {
+  "start": 79.2,
+  "end": 79.82,
+  "text": " Assalamualaikum.",
+  "words": [
+   {
+    "w": " Assalamualaikum.",
+    "s": 79.2,
+    "e": 79.82
+   }
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+work/footage/
+work/thumbs/
+work/test/
+work/hf/node_modules/
+work/hf/venice/assets/clips/
+work/hf/venice/.hyperframes/
+work/out/
+work/voice/*.pcm
+work/voice/*.f32
+work/*.f32
+work/hf/package-lock.json
+work/tok.txt
+work/probe.tsv
+work/all.tsv
+work/files.tsv
+work/lstats.tsv
