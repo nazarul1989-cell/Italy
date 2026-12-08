@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Greyfriars Bobby preview</title>
+<meta name="claude:search" content="A vertical video preview player for a short Malay-language travel story about Greyfriars Bobby, the loyal dog of Edinburgh. Press play to watch the edited composition with voiceover, music, sound effects, captions and motion titles, and scrub through its scenes. Dark cinema-style screen with a phone-shaped frame and a scene list." />
+<style>
+/* VOICE: quiet screening room, tender subject, let the film carry it
+   IDEA: a review screener, the film in a phone frame, scene log beside
+   PICTURE: the 9:16 film itself, as large as the window allows
+   COLOUR and TYPE: near-black stone, warm gold accent from the film titles; Montserrat UI
+   LAYOUT: film centre-left, transport under it, scene list right; stacks on phones */
+:root{color-scheme:dark;--bg:#0d0d0f;--panel:#17171a;--ink:#eeeae2;--mute:#9a958c;--gold:#f3c969}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Montserrat,Inter,system-ui,sans-serif;overflow-x:clip}
+@font-face{font-family:Montserrat;font-weight:600 900;src:url(assets/fonts/Montserrat-800.woff2) format('woff2')}
+.wrap{display:flex;gap:28px;justify-content:center;align-items:flex-start;padding:20px max(3vw,12px)}
+.stage-col{display:flex;flex-direction:column;align-items:center;gap:14px}
+.stage{position:relative;background:#000;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px #2a2a2e,0 30px 80px rgba(0,0,0,.6)}
+.stage iframe{position:absolute;left:0;top:0;width:1080px;height:1920px;border:0;transform-origin:0 0;pointer-events:none}
+.cover{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.35);cursor:pointer;border:0;color:#fff;font:inherit}
+.cover span{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;background:var(--gold);color:#111;font-size:34px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.cover small{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#ddd;font-weight:600}
+.bar{display:flex;align-items:center;gap:12px;width:100%}
+button.ctl{width:44px;height:44px;border-radius:50%;border:1px solid #333;background:var(--panel);color:var(--ink);font-size:18px;cursor:pointer;flex:none}
+button.ctl:focus-visible,input:focus-visible,.scenes button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+input[type=range]{flex:1;accent-color:var(--gold);height:44px}
+.time{font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap;font-weight:600;font-size:14px}
+aside{width:320px;flex:none}
+h1{font-size:22px;line-height:1.15;margin:4px 0 6px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+.scenes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;max-height:70vh;overflow:auto}
+.scenes button{width:100%;display:flex;gap:12px;align-items:baseline;text-align:left;background:none;border:0;color:var(--ink);padding:9px 10px;border-radius:8px;cursor:pointer;font:inherit;min-height:40px}
+.scenes button:hover{background:var(--panel)}
+.scenes button.on{background:var(--panel);box-shadow:inset 3px 0 0 var(--gold)}
+.scenes b{font-variant-numeric:tabular-nums;color:var(--gold);font-size:13px;width:44px;flex:none}
+.note{margin-top:16px;color:var(--mute);font-size:13px}
+@media(max-width:820px){.wrap{flex-direction:column;align-items:center}aside{width:min(100%,520px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="stage-col">
+    <div class="stage" id="stage">
+      <iframe id="comp" src="comp.html" title="Composition" scrolling="no"></iframe>
+      <button class="cover" id="cover" aria-label="Play preview"><span>▶</span><small id="loadMsg">Memuatkan…</small></button>
+    </div>
+    <div class="bar" id="bar">
+      <button class="ctl" id="play" aria-label="Play or pause">▶</button>
+      <input type="range" id="seek" min="0" max="92" step="0.01" value="0" aria-label="Seek" />
+      <span class="time" id="time">0:00 / 1:32</span>
+      <button class="ctl" id="mute" aria-label="Mute">🔊</button>
+    </div>
+  </div>
+  <aside>
+    <h1>Greyfriars Bobby: Hachiko versi Scotland</h1>
+    <p class="sub">Preview (belum render) · 1080×1920 · 1:32</p>
+    <ol class="scenes" id="scenes"></ol>
+    <details class="note"><summary>Kredit foto (Wikimedia Commons)</summary>Greyfriars Bobby statue, Flickr 10933257214 (CC BY 2.0) · Greyfriars Bobby Bar and Statue (CC BY-SA 4.0) · Portrait of dog, possibly Greyfriars Bobby, W. G. Patterson (CC BY 2.0) · Greyfriars Kirkyard, Edinburgh 2 (CC BY-SA 4.0) · Greyfriars Kirkyard Memorials (CC BY-SA 4.0) · Edinburgh Greyfriars Bobby monument, Domob (CC BY-SA 4.0) · Skye terrier 800, Pleple2000 (CC BY-SA 3.0) · The Hachiko statue at Shibuya (CC BY-SA 4.0)</details>
+    <p class="note">This is a live preview of the HyperFrames composition, playing in your browser. Video shows at preview quality; the final render will be full 1080p.</p>
+  </aside>
+</div>
+<script>
+{
+const SCENES=[[0,"Hook: Hachiko versi Scotland"],[6.6,"Bukan di stesen kereta api"],[9.6,"…tapi di kawasan KUBUR"],[12.2,"Assalamualaikum, Edinburgh"],[17.3,"Nama dia Greyfriars Bobby"],[19.35,"Skye Terrier, 1800-an"],[24.3,"John Gray, tuan Bobby"],[28.55,"Anggota polis Edinburgh"],[31.9,"Greyfriars Kirkyard"],[39.5,"Bertahun-tahun setia"],[45.65,"Bayangkanlah…"],[50.65,"Hachiko vs Bobby"],[62.3,"Dua anjing, dua negara"],[68.3,"Patung Greyfriars Bobby"],[71.8,"Jangan lupa singgah"],[75.05,"Ambil gambar"],[79.9,"Inilah menariknya travel"],[85,"Penutup"]];
+const TOTAL=92;
+const $=id=>document.getElementById(id);
+const frame=$('comp'),stage=$('stage'),seek=$('seek'),timeEl=$('time'),playBtn=$('play'),cover=$('cover');
+let W=null,tl=null,items=[],playing=false,t=0,t0=0,wall0=0,muted=false;
+const fmt=s=>{s=Math.max(0,s);return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')};
+$('scenes').innerHTML=SCENES.map(([s,n],i)=>`<li><button data-t="${s}" id="sc${i}"><b>${fmt(s)}</b><span>${n}</span></button></li>`).join('');
+$('scenes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){go(+b.dataset.t+0.05);}});
+function fit(){
+  const maxH=Math.min(window.innerHeight-110,1100),maxW=Math.min(window.innerWidth-24,620);
+  const sc=Math.min(maxH/1920,maxW/1080);
+  stage.style.width=1080*sc+'px';stage.style.height=1920*sc+'px';frame.style.transform=`scale(${sc})`;
+  $('bar').style.width=Math.max(1080*sc,300)+'px';
+}
+const ro=new ResizeObserver(fit);ro.observe(document.body);fit();
+frame.addEventListener('load',()=>{
+  W=frame.contentWindow;const d=frame.contentDocument;
+  tl=W.__timelines&&W.__timelines.main;
+  items=[...d.querySelectorAll('[data-start]')].filter(el=>el.id!=='root').map(el=>({el,s:+el.dataset.start,d:+el.dataset.duration,m:+(el.dataset.mediaStart||0),v:+(el.dataset.volume||1),fi:+(el.dataset.fadeIn||0),fo:+(el.dataset.fadeOut||0),media:el instanceof W.HTMLMediaElement}));
+  let ready=0;const media=items.filter(i=>i.media);
+  media.forEach(i=>{i.el.preload='auto';const done=()=>{ready++;$('loadMsg').textContent=ready<media.length?`Memuatkan ${ready}/${media.length}`:'Tekan untuk main';};
+    if(i.el.readyState>=3)done();else i.el.addEventListener('canplaythrough',done,{once:true});i.el.load();});
+  render(0,false);
+});
+function render(now,isPlaying){
+  if(!tl)return;
+  tl.time(Math.min(now,TOTAL-0.001));
+  for(const i of items){
+    const on=now>=i.s&&now<i.s+i.d;
+    if(!i.media){i.el.style.visibility=on?'':'hidden';continue;}
+    if(i.el.tagName==='VIDEO')i.el.style.visibility=on?'':'hidden';
+    if(on){
+      const target=i.m+(now-i.s);
+      if(Math.abs(i.el.currentTime-target)>(isPlaying?0.3:0.04)){try{i.el.currentTime=target}catch(e){}}
+      if(i.el.tagName==='AUDIO'){let g=i.v;const lt=now-i.s;if(i.fi&&lt<i.fi)g*=lt/i.fi;if(i.fo&&i.d-lt<i.fo)g*=(i.d-lt)/i.fo;i.el.volume=Math.max(0,Math.min(1,g));i.el.muted=muted;}
+      if(isPlaying&&i.el.paused)i.el.play().catch(()=>{});
+      if(!isPlaying&&!i.el.paused)i.el.pause();
+    }else if(!i.el.paused){i.el.pause();}
+  }
+  seek.value=now;timeEl.textContent=fmt(now)+' / '+fmt(TOTAL);
+  let cur=0;SCENES.forEach(([s],k)=>{if(now>=s)cur=k});
+  document.querySelectorAll('.scenes button').forEach((b,k)=>b.classList.toggle('on',k===cur));
+}
+function loop(){if(!playing)return;t=t0+(performance.now()-wall0)/1000;if(t>=TOTAL){t=TOTAL;pause();render(t,false);return;}render(t,true);requestAnimationFrame(loop);}
+function play(){if(!tl)return;if(t>=TOTAL-0.05)t=0;playing=true;t0=t;wall0=performance.now();playBtn.textContent='❚❚';cover.style.display='none';loop();}
+function pause(){playing=false;playBtn.textContent='▶';render(t,false);}
+function go(v){t=Math.max(0,Math.min(TOTAL,v));if(playing){t0=t;wall0=performance.now();items.forEach(i=>{if(i.media&&!i.el.paused)i.el.pause()});}else render(t,false);}
+playBtn.addEventListener('click',()=>playing?pause():play());
+cover.addEventListener('click',play);
+seek.addEventListener('input',()=>go(+seek.value));
+$('mute').addEventListener('click',()=>{muted=!muted;$('mute').textContent=muted?'🔇':'🔊';items.forEach(i=>{if(i.media)i.el.muted=muted||i.el.tagName==='VIDEO'})});
+document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();playing?pause():play();}if(e.code==='ArrowRight')go(t+5);if(e.code==='ArrowLeft')go(t-5);});
+}
+</script>
+</body>
+</html>

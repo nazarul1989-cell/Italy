@@ -1,0 +1,1364 @@
+[
+{
+"text": "Hangpa",
+"type": "word",
+"start": 0.409,
+"end": 0.649
+},
+{
+"text": "tahu",
+"type": "word",
+"start": 0.729,
+"end": 0.969
+},
+{
+"text": "tak,",
+"type": "word",
+"start": 1.049,
+"end": 1.366
+},
+{
+"text": "kalau",
+"type": "word",
+"start": 1.446,
+"end": 1.606
+},
+{
+"text": "Jepun",
+"type": "word",
+"start": 1.686,
+"end": 2.006
+},
+{
+"text": "ada",
+"type": "word",
+"start": 2.086,
+"end": 2.166
+},
+{
+"text": "Hachiko,",
+"type": "word",
+"start": 2.206,
+"end": 2.978
+},
+{
+"text": "Scotland",
+"type": "word",
+"start": 3.058,
+"end": 3.538
+},
+{
+"text": "pun",
+"type": "word",
+"start": 3.618,
+"end": 3.698
+},
+{
+"text": "ada",
+"type": "word",
+"start": 3.778,
+"end": 3.938
+},
+{
+"text": "anjing",
+"type": "word",
+"start": 4.058,
+"end": 4.258
+},
+{
+"text": "yang",
+"type": "word",
+"start": 4.338,
+"end": 4.418
+},
+{
+"text": "kisah",
+"type": "word",
+"start": 4.498,
+"end": 4.738
+},
+{
+"text": "kesetiaan",
+"type": "word",
+"start": 4.818,
+"end": 5.298
+},
+{
+"text": "dia",
+"type": "word",
+"start": 5.378,
+"end": 5.458
+},
+{
+"text": "boleh",
+"type": "word",
+"start": 5.538,
+"end": 5.698
+},
+{
+"text": "buat",
+"type": "word",
+"start": 5.778,
+"end": 5.858
+},
+{
+"text": "kita",
+"type": "word",
+"start": 5.938,
+"end": 6.098
+},
+{
+"text": "sebak!",
+"type": "word",
+"start": 6.178,
+"end": 6.818
+},
+{
+"text": "Tapi",
+"type": "word",
+"start": 7.083,
+"end": 7.163
+},
+{
+"text": "kali",
+"type": "word",
+"start": 7.203,
+"end": 7.403
+},
+{
+"text": "ni",
+"type": "word",
+"start": 7.523,
+"end": 7.643
+},
+{
+"text": "bukan",
+"type": "word",
+"start": 7.883,
+"end": 8.123
+},
+{
+"text": "tunggu",
+"type": "word",
+"start": 8.203,
+"end": 8.363
+},
+{
+"text": "tuan",
+"type": "word",
+"start": 8.443,
+"end": 8.603
+},
+{
+"text": "dekat",
+"type": "word",
+"start": 8.683,
+"end": 8.843
+},
+{
+"text": "stesen",
+"type": "word",
+"start": 8.883,
+"end": 9.163
+},
+{
+"text": "kereta",
+"type": "word",
+"start": 9.203,
+"end": 9.403
+},
+{
+"text": "api…",
+"type": "word",
+"start": 9.603,
+"end": 9.965
+},
+{
+"text": "dia",
+"type": "word",
+"start": 10.029,
+"end": 10.189
+},
+{
+"text": "tunggu",
+"type": "word",
+"start": 10.229,
+"end": 10.509
+},
+{
+"text": "tuan",
+"type": "word",
+"start": 10.589,
+"end": 10.829
+},
+{
+"text": "dekat",
+"type": "word",
+"start": 10.909,
+"end": 11.069
+},
+{
+"text": "kawasan",
+"type": "word",
+"start": 11.149,
+"end": 11.549
+},
+{
+"text": "kubur!",
+"type": "word",
+"start": 11.629,
+"end": 12.429
+},
+{
+"text": "Assalamualaikum!",
+"type": "word",
+"start": 12.665,
+"end": 13.745
+},
+{
+"text": "Hari",
+"type": "word",
+"start": 13.969,
+"end": 14.145
+},
+{
+"text": "ni",
+"type": "word",
+"start": 14.225,
+"end": 14.385
+},
+{
+"text": "kita",
+"type": "word",
+"start": 14.545,
+"end": 14.705
+},
+{
+"text": "nak",
+"type": "word",
+"start": 14.785,
+"end": 14.865
+},
+{
+"text": "cerita",
+"type": "word",
+"start": 14.905,
+"end": 15.185
+},
+{
+"text": "satu",
+"type": "word",
+"start": 15.225,
+"end": 15.425
+},
+{
+"text": "kisah",
+"type": "word",
+"start": 15.505,
+"end": 15.745
+},
+{
+"text": "menarik",
+"type": "word",
+"start": 15.865,
+"end": 16.225
+},
+{
+"text": "dekat",
+"type": "word",
+"start": 16.305,
+"end": 16.545
+},
+{
+"text": "Edinburgh,",
+"type": "word",
+"start": 16.625,
+"end": 17.185
+},
+{
+"text": "Scotland.",
+"type": "word",
+"start": 17.345,
+"end": 17.585
+},
+{
+"text": "Nama",
+"type": "word",
+"start": 17.729,
+"end": 17.969
+},
+{
+"text": "dia",
+"type": "word",
+"start": 18.089,
+"end": 18.209
+},
+{
+"text": "Greyfriars",
+"type": "word",
+"start": 18.449,
+"end": 19.089
+},
+{
+"text": "Bobby.",
+"type": "word",
+"start": 19.169,
+"end": 19.569
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 19.745,
+"end": 19.985
+},
+{
+"text": "ni",
+"type": "word",
+"start": 20.065,
+"end": 20.145
+},
+{
+"text": "seekor",
+"type": "word",
+"start": 20.225,
+"end": 20.545
+},
+{
+"text": "anjing",
+"type": "word",
+"start": 20.665,
+"end": 20.865
+},
+{
+"text": "baka",
+"type": "word",
+"start": 20.945,
+"end": 21.185
+},
+{
+"text": "Skye",
+"type": "word",
+"start": 21.265,
+"end": 21.545
+},
+{
+"text": "Terrier",
+"type": "word",
+"start": 21.585,
+"end": 22.065
+},
+{
+"text": "yang",
+"type": "word",
+"start": 22.145,
+"end": 22.225
+},
+{
+"text": "hidup",
+"type": "word",
+"start": 22.305,
+"end": 22.545
+},
+{
+"text": "sekitar",
+"type": "word",
+"start": 22.625,
+"end": 22.945
+},
+{
+"text": "tahun",
+"type": "word",
+"start": 23.025,
+"end": 23.265
+},
+{
+"text": "1800-an.",
+"type": "word",
+"start": 23.345,
+"end": 24.625
+},
+{
+"text": "Diceritakan,",
+"type": "word",
+"start": 24.74,
+"end": 25.54
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 25.62,
+"end": 25.86
+},
+{
+"text": "ni",
+"type": "word",
+"start": 25.94,
+"end": 26.02
+},
+{
+"text": "sangat",
+"type": "word",
+"start": 26.18,
+"end": 26.5
+},
+{
+"text": "rapat",
+"type": "word",
+"start": 26.58,
+"end": 26.82
+},
+{
+"text": "dengan",
+"type": "word",
+"start": 26.9,
+"end": 27.06
+},
+{
+"text": "tuannya",
+"type": "word",
+"start": 27.14,
+"end": 27.54
+},
+{
+"text": "yang",
+"type": "word",
+"start": 27.62,
+"end": 27.7
+},
+{
+"text": "bernama",
+"type": "word",
+"start": 27.78,
+"end": 28.1
+},
+{
+"text": "John",
+"type": "word",
+"start": 28.18,
+"end": 28.42
+},
+{
+"text": "Gray.",
+"type": "word",
+"start": 28.5,
+"end": 28.91
+},
+{
+"text": "Tuannya",
+"type": "word",
+"start": 28.951,
+"end": 29.271
+},
+{
+"text": "ni",
+"type": "word",
+"start": 29.351,
+"end": 29.431
+},
+{
+"text": "dikatakan",
+"type": "word",
+"start": 29.471,
+"end": 29.911
+},
+{
+"text": "bekerja",
+"type": "word",
+"start": 29.991,
+"end": 30.391
+},
+{
+"text": "sebagai",
+"type": "word",
+"start": 30.471,
+"end": 30.711
+},
+{
+"text": "anggota",
+"type": "word",
+"start": 30.791,
+"end": 31.111
+},
+{
+"text": "polis",
+"type": "word",
+"start": 31.191,
+"end": 31.431
+},
+{
+"text": "di",
+"type": "word",
+"start": 31.511,
+"end": 31.591
+},
+{
+"text": "Edinburgh.",
+"type": "word",
+"start": 31.631,
+"end": 32.142
+},
+{
+"text": "Sampailah",
+"type": "word",
+"start": 32.321,
+"end": 32.801
+},
+{
+"text": "satu",
+"type": "word",
+"start": 32.841,
+"end": 33.041
+},
+{
+"text": "hari,",
+"type": "word",
+"start": 33.121,
+"end": 33.672
+},
+{
+"text": "tuannya",
+"type": "word",
+"start": 33.752,
+"end": 33.992
+},
+{
+"text": "meninggal",
+"type": "word",
+"start": 34.072,
+"end": 34.392
+},
+{
+"text": "dunia",
+"type": "word",
+"start": 34.472,
+"end": 34.792
+},
+{
+"text": "dan",
+"type": "word",
+"start": 35.064,
+"end": 35.144
+},
+{
+"text": "dikebumikan",
+"type": "word",
+"start": 35.224,
+"end": 35.944
+},
+{
+"text": "di",
+"type": "word",
+"start": 35.984,
+"end": 36.024
+},
+{
+"text": "Greyfriars",
+"type": "word",
+"start": 36.104,
+"end": 36.664
+},
+{
+"text": "Kirkyard,",
+"type": "word",
+"start": 36.744,
+"end": 37.366
+},
+{
+"text": "sebuah",
+"type": "word",
+"start": 37.446,
+"end": 37.686
+},
+{
+"text": "tanah",
+"type": "word",
+"start": 37.766,
+"end": 37.926
+},
+{
+"text": "perkuburan",
+"type": "word",
+"start": 38.006,
+"end": 38.406
+},
+{
+"text": "bersejarah",
+"type": "word",
+"start": 38.486,
+"end": 39.046
+},
+{
+"text": "di",
+"type": "word",
+"start": 39.086,
+"end": 39.126
+},
+{
+"text": "Edinburgh.",
+"type": "word",
+"start": 39.206,
+"end": 39.761
+},
+{
+"text": "Apa",
+"type": "word",
+"start": 39.941,
+"end": 40.053
+},
+{
+"text": "yang",
+"type": "word",
+"start": 40.133,
+"end": 40.213
+},
+{
+"text": "menariknya,",
+"type": "word",
+"start": 40.293,
+"end": 41.173
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 41.213,
+"end": 41.493
+},
+{
+"text": "dikatakan",
+"type": "word",
+"start": 41.573,
+"end": 42.053
+},
+{
+"text": "tetap",
+"type": "word",
+"start": 42.133,
+"end": 42.533
+},
+{
+"text": "kembali",
+"type": "word",
+"start": 42.613,
+"end": 42.933
+},
+{
+"text": "ke",
+"type": "word",
+"start": 43.013,
+"end": 43.093
+},
+{
+"text": "kawasan",
+"type": "word",
+"start": 43.146,
+"end": 43.413
+},
+{
+"text": "kubur",
+"type": "word",
+"start": 43.493,
+"end": 43.733
+},
+{
+"text": "tuannya",
+"type": "word",
+"start": 43.813,
+"end": 44.293
+},
+{
+"text": "selama",
+"type": "word",
+"start": 44.373,
+"end": 44.693
+},
+{
+"text": "bertahun-tahun.",
+"type": "word",
+"start": 44.773,
+"end": 45.848
+},
+{
+"text": "Bayangkanlah,",
+"type": "word",
+"start": 46.071,
+"end": 46.888
+},
+{
+"text": "tuannya",
+"type": "word",
+"start": 46.968,
+"end": 47.208
+},
+{
+"text": "dah",
+"type": "word",
+"start": 47.248,
+"end": 47.368
+},
+{
+"text": "tak",
+"type": "word",
+"start": 47.448,
+"end": 47.528
+},
+{
+"text": "ada,",
+"type": "word",
+"start": 47.688,
+"end": 48.087
+},
+{
+"text": "tapi",
+"type": "word",
+"start": 48.167,
+"end": 48.327
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 48.407,
+"end": 48.647
+},
+{
+"text": "masih",
+"type": "word",
+"start": 48.727,
+"end": 49.127
+},
+{
+"text": "setia",
+"type": "word",
+"start": 49.247,
+"end": 49.447
+},
+{
+"text": "berada",
+"type": "word",
+"start": 49.527,
+"end": 49.767
+},
+{
+"text": "dekat",
+"type": "word",
+"start": 49.807,
+"end": 49.927
+},
+{
+"text": "kawasan",
+"type": "word",
+"start": 50.007,
+"end": 50.327
+},
+{
+"text": "tersebut.",
+"type": "word",
+"start": 50.407,
+"end": 50.981
+},
+{
+"text": "Sebab",
+"type": "word",
+"start": 51.114,
+"end": 51.221
+},
+{
+"text": "itulah",
+"type": "word",
+"start": 51.301,
+"end": 51.701
+},
+{
+"text": "kisah",
+"type": "word",
+"start": 51.741,
+"end": 52.021
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 52.061,
+"end": 52.341
+},
+{
+"text": "ni",
+"type": "word",
+"start": 52.421,
+"end": 52.501
+},
+{
+"text": "selalu",
+"type": "word",
+"start": 52.581,
+"end": 52.981
+},
+{
+"text": "dibandingkan",
+"type": "word",
+"start": 53.021,
+"end": 53.541
+},
+{
+"text": "dengan",
+"type": "word",
+"start": 53.621,
+"end": 53.781
+},
+{
+"text": "Hachiko",
+"type": "word",
+"start": 53.821,
+"end": 54.261
+},
+{
+"text": "dari",
+"type": "word",
+"start": 54.314,
+"end": 54.421
+},
+{
+"text": "Jepun.",
+"type": "word",
+"start": 54.501,
+"end": 54.96
+},
+{
+"text": "Kalau",
+"type": "word",
+"start": 55.057,
+"end": 55.217
+},
+{
+"text": "Hachiko",
+"type": "word",
+"start": 55.257,
+"end": 55.617
+},
+{
+"text": "terkenal",
+"type": "word",
+"start": 55.697,
+"end": 56.097
+},
+{
+"text": "sebab",
+"type": "word",
+"start": 56.177,
+"end": 56.417
+},
+{
+"text": "menunggu",
+"type": "word",
+"start": 56.497,
+"end": 56.737
+},
+{
+"text": "tuannya",
+"type": "word",
+"start": 56.817,
+"end": 57.217
+},
+{
+"text": "di",
+"type": "word",
+"start": 57.257,
+"end": 57.297
+},
+{
+"text": "Stesen",
+"type": "word",
+"start": 57.377,
+"end": 57.697
+},
+{
+"text": "Shibuya,",
+"type": "word",
+"start": 57.737,
+"end": 58.395
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 58.46,
+"end": 58.78
+},
+{
+"text": "pula",
+"type": "word",
+"start": 58.86,
+"end": 59.1
+},
+{
+"text": "terkenal",
+"type": "word",
+"start": 59.18,
+"end": 59.66
+},
+{
+"text": "dengan",
+"type": "word",
+"start": 59.7,
+"end": 59.9
+},
+{
+"text": "kisah",
+"type": "word",
+"start": 59.94,
+"end": 60.3
+},
+{
+"text": "kesetiaannya",
+"type": "word",
+"start": 60.38,
+"end": 61.1
+},
+{
+"text": "di",
+"type": "word",
+"start": 61.14,
+"end": 61.18
+},
+{
+"text": "tanah",
+"type": "word",
+"start": 61.26,
+"end": 61.5
+},
+{
+"text": "perkuburan",
+"type": "word",
+"start": 61.58,
+"end": 61.98
+},
+{
+"text": "Edinburgh.",
+"type": "word",
+"start": 62.06,
+"end": 62.611
+},
+{
+"text": "Dua",
+"type": "word",
+"start": 62.746,
+"end": 62.839
+},
+{
+"text": "ekor",
+"type": "word",
+"start": 62.919,
+"end": 63.159
+},
+{
+"text": "anjing,",
+"type": "word",
+"start": 63.239,
+"end": 63.954
+},
+{
+"text": "dua",
+"type": "word",
+"start": 64.034,
+"end": 64.154
+},
+{
+"text": "negara",
+"type": "word",
+"start": 64.194,
+"end": 64.514
+},
+{
+"text": "berbeza,",
+"type": "word",
+"start": 64.594,
+"end": 65.155
+},
+{
+"text": "tapi",
+"type": "word",
+"start": 65.235,
+"end": 65.395
+},
+{
+"text": "kedua-duanya",
+"type": "word",
+"start": 65.475,
+"end": 66.195
+},
+{
+"text": "mempunyai",
+"type": "word",
+"start": 66.275,
+"end": 66.675
+},
+{
+"text": "kisah",
+"type": "word",
+"start": 66.715,
+"end": 67.075
+},
+{
+"text": "yang",
+"type": "word",
+"start": 67.155,
+"end": 67.235
+},
+{
+"text": "cukup",
+"type": "word",
+"start": 67.395,
+"end": 67.715
+},
+{
+"text": "menyentuh",
+"type": "word",
+"start": 67.795,
+"end": 68.115
+},
+{
+"text": "hati.",
+"type": "word",
+"start": 68.195,
+"end": 68.573
+},
+{
+"text": "Sampai",
+"type": "word",
+"start": 68.72,
+"end": 68.96
+},
+{
+"text": "hari",
+"type": "word",
+"start": 69.04,
+"end": 69.12
+},
+{
+"text": "ni,",
+"type": "word",
+"start": 69.2,
+"end": 69.44
+},
+{
+"text": "korang",
+"type": "word",
+"start": 69.52,
+"end": 69.68
+},
+{
+"text": "boleh",
+"type": "word",
+"start": 69.76,
+"end": 69.88
+},
+{
+"text": "jumpa",
+"type": "word",
+"start": 69.92,
+"end": 70.24
+},
+{
+"text": "patung",
+"type": "word",
+"start": 70.32,
+"end": 70.56
+},
+{
+"text": "Greyfriars",
+"type": "word",
+"start": 70.64,
+"end": 71.12
+},
+{
+"text": "Bobby",
+"type": "word",
+"start": 71.2,
+"end": 71.44
+},
+{
+"text": "di",
+"type": "word",
+"start": 71.52,
+"end": 71.56
+},
+{
+"text": "Edinburgh.",
+"type": "word",
+"start": 71.6,
+"end": 72.159
+},
+{
+"text": "Jadi",
+"type": "word",
+"start": 72.213,
+"end": 72.533
+},
+{
+"text": "kalau",
+"type": "word",
+"start": 72.613,
+"end": 72.773
+},
+{
+"text": "hangpa",
+"type": "word",
+"start": 72.853,
+"end": 73.013
+},
+{
+"text": "mai",
+"type": "word",
+"start": 73.093,
+"end": 73.173
+},
+{
+"text": "Scotland",
+"type": "word",
+"start": 73.373,
+"end": 73.573
+},
+{
+"text": "nanti,",
+"type": "word",
+"start": 73.613,
+"end": 74.133
+},
+{
+"text": "jangan",
+"type": "word",
+"start": 74.173,
+"end": 74.373
+},
+{
+"text": "lupa",
+"type": "word",
+"start": 74.413,
+"end": 74.693
+},
+{
+"text": "singgah",
+"type": "word",
+"start": 74.773,
+"end": 74.933
+},
+{
+"text": "sini.",
+"type": "word",
+"start": 75.013,
+"end": 75.333
+},
+{
+"text": "Bukan",
+"type": "word",
+"start": 75.483,
+"end": 75.723
+},
+{
+"text": "sekadar",
+"type": "word",
+"start": 75.803,
+"end": 76.043
+},
+{
+"text": "ambil",
+"type": "word",
+"start": 76.123,
+"end": 76.203
+},
+{
+"text": "gambar",
+"type": "word",
+"start": 76.283,
+"end": 76.603
+},
+{
+"text": "dengan",
+"type": "word",
+"start": 76.656,
+"end": 76.763
+},
+{
+"text": "patung",
+"type": "word",
+"start": 76.843,
+"end": 77.083
+},
+{
+"text": "anjing",
+"type": "word",
+"start": 77.163,
+"end": 77.323
+},
+{
+"text": "ni,",
+"type": "word",
+"start": 77.403,
+"end": 77.803
+},
+{
+"text": "tapi",
+"type": "word",
+"start": 77.843,
+"end": 78.043
+},
+{
+"text": "kenali",
+"type": "word",
+"start": 78.123,
+"end": 78.603
+},
+{
+"text": "juga",
+"type": "word",
+"start": 78.683,
+"end": 78.923
+},
+{
+"text": "kisah",
+"type": "word",
+"start": 79.003,
+"end": 79.323
+},
+{
+"text": "di",
+"type": "word",
+"start": 79.403,
+"end": 79.483
+},
+{
+"text": "sebaliknya.",
+"type": "word",
+"start": 79.523,
+"end": 80.087
+},
+{
+"text": "Inilah",
+"type": "word",
+"start": 80.299,
+"end": 80.566
+},
+{
+"text": "menariknya",
+"type": "word",
+"start": 80.646,
+"end": 81.046
+},
+{
+"text": "travel.",
+"type": "word",
+"start": 81.286,
+"end": 81.606
+},
+{
+"text": "Kita",
+"type": "word",
+"start": 81.715,
+"end": 81.875
+},
+{
+"text": "bukan",
+"type": "word",
+"start": 81.915,
+"end": 82.115
+},
+{
+"text": "sekadar",
+"type": "word",
+"start": 82.195,
+"end": 82.435
+},
+{
+"text": "datang",
+"type": "word",
+"start": 82.555,
+"end": 82.835
+},
+{
+"text": "tengok",
+"type": "word",
+"start": 82.915,
+"end": 83.115
+},
+{
+"text": "bangunan,",
+"type": "word",
+"start": 83.155,
+"end": 83.875
+},
+{
+"text": "gunung",
+"type": "word",
+"start": 84.035,
+"end": 84.355
+},
+{
+"text": "dan",
+"type": "word",
+"start": 84.435,
+"end": 84.515
+},
+{
+"text": "tempat",
+"type": "word",
+"start": 84.595,
+"end": 84.755
+},
+{
+"text": "cantik.",
+"type": "word",
+"start": 84.835,
+"end": 85.315
+},
+{
+"text": "Kita",
+"type": "word",
+"start": 85.365,
+"end": 85.605
+},
+{
+"text": "datang",
+"type": "word",
+"start": 85.725,
+"end": 86.085
+},
+{
+"text": "untuk",
+"type": "word",
+"start": 86.165,
+"end": 86.325
+},
+{
+"text": "kenal",
+"type": "word",
+"start": 86.405,
+"end": 86.725
+},
+{
+"text": "sejarah",
+"type": "word",
+"start": 86.805,
+"end": 87.365
+},
+{
+"text": "dan",
+"type": "word",
+"start": 87.445,
+"end": 87.525
+},
+{
+"text": "cerita",
+"type": "word",
+"start": 87.605,
+"end": 88.005
+},
+{
+"text": "sesebuah",
+"type": "word",
+"start": 88.085,
+"end": 88.485
+},
+{
+"text": "negara.",
+"type": "word",
+"start": 88.565,
+"end": 89.205
+}
+]
