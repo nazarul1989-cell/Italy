@@ -24,22 +24,27 @@ def scene(id, kind, src, start, end, **kw):
 scene("s01", "img", "assets/photos/statue1.jpg", 0.0, 7.00, pos="50% 35%", kb=(1.18, 1.05, 0, 0), cls="dim")
 scene("s02", "img", "assets/photos/hachiko.jpg", 7.00, 10.00, pos="78% 50%", kb=(1.05, 1.16, -30, 10), cls="mono")
 scene("s03", "img", "assets/photos/kirkyard_mem.jpg", 10.00, 12.62, pos="50% 50%", kb=(1.0, 1.22, 0, 0), cls="dark")
-scene("s04", "vid", "assets/video/IMG_2515_graded.mp4", 12.62, 17.72, mstart=0.0)
+scene("s04", "vid", "assets/video/IMG_2517_graded.mp4", 12.62, 15.30, mstart=0.0)
+scene("s04b", "vid", "assets/video/IMG_2515_graded.mp4", 15.30, 17.72, mstart=0.0)
 scene("s05", "img", "assets/photos/statue_bar.jpg", 17.72, 19.75, pos="62% 50%", kb=(1.12, 1.02, 0, 0))
-scene("s06", "img", "assets/photos/kirkyard1.jpg", 19.75, 24.72, pos="50% 50%", kb=(1.1, 1.2, 0, 0), cls="blurbg")
+scene("s06", "vid", "assets/video/IMG_2510_graded.mp4", 19.75, 24.72, mstart=0.0)
 scene("s07", "img", "assets/photos/bobby_old.jpg", 24.72, 28.95, pos="45% 50%", kb=(1.15, 1.25, 0, 0), cls="blurbg sepia")
 scene("s08", "vid", "assets/video/IMG_2498_graded.mp4", 28.95, 32.32, mstart=0.0, cls="sepia")
-scene("s09", "img", "assets/photos/kirkyard1.jpg", 32.32, 39.90, pos="35% 50%", kb=(1.04, 1.16, 40, -10), cls="cold")
+scene("s09", "img", "assets/photos/kirkyard1.jpg", 32.32, 37.90, pos="35% 50%", kb=(1.04, 1.16, 40, -10), cls="cold")
+scene("s09b", "vid", "assets/video/IMG_2509_graded.mp4", 37.90, 39.90, mstart=1.0, cls="cold")
 scene("s10", "img", "assets/photos/monument.jpg", 39.90, 46.05, pos="18% 50%", kb=(1.08, 1.2, 60, 0), cls="cold")
 scene("s11", "img", "assets/photos/statue1.jpg", 46.05, 51.05, pos="50% 30%", kb=(1.35, 1.6, 0, 40), cls="bw2color")
 scene("s12", "split", None, 51.05, 62.72)
 scene("s13", "img", "assets/photos/kirkyard_mem.jpg", 62.72, 68.70, pos="50% 50%", kb=(1.1, 1.1, 0, 0), cls="blurbg")
 scene("s14", "img", "assets/photos/statue_bar.jpg", 68.70, 72.20, pos="50% 50%", kb=(1.0, 1.14, 0, 0))
 scene("s15", "vid", "assets/video/IMG_2516_graded.mp4", 72.20, 75.45, mstart=0.0)
-scene("s16", "img", "assets/photos/statue1.jpg", 75.45, 80.30, pos="50% 50%", kb=(1.0, 1.08, 0, 0))
-scene("s17", "vid", "assets/video/IMG_2498_graded.mp4", 80.30, 83.05, mstart=2.95)
-scene("s18", "img", "assets/photos/statue_bar.jpg", 83.05, 85.00, pos="12% 50%", kb=(1.2, 1.08, 30, 0), cls="warm")
-scene("s19", "img", "assets/photos/monument.jpg", 85.00, TOTAL, pos="40% 50%", kb=(1.15, 1.02, 0, 0), cls="warm")
+scene("s16a", "vid", "assets/video/IMG_2527_graded.mp4", 75.45, 77.60, mstart=0.5)
+scene("s16", "img", "assets/photos/statue1.jpg", 77.60, 80.30, pos="50% 50%", kb=(1.0, 1.08, 0, 0))
+scene("s17", "vid", "assets/video/IMG_2528_graded.mp4", 80.30, 83.10, mstart=1.0)
+scene("s18", "vid", "assets/video/IMG_2513_graded.mp4", 83.10, 84.00, mstart=0.4)
+scene("s18b", "vid", "assets/video/IMG_2508_graded.mp4", 84.00, 84.62, mstart=3.0)
+scene("s18c", "vid", "assets/video/IMG_2525_graded.mp4", 84.62, 85.60, mstart=0.5, cls="warm")
+scene("s19", "img", "assets/photos/monument.jpg", 85.60, TOTAL, pos="40% 50%", kb=(1.15, 1.02, 0, 0), cls="warm")
 
 # ---------------------------------------------------------------- sfx
 SFX = [
@@ -205,15 +210,15 @@ el("tagEd", w(45) - 0.1, 17.7, '<span class="pin"></span><div>Edinburgh<small>Sc
 # s05 Greyfriars Bobby title
 el("gbTitle", w(49) - 0.05, 19.75, '<div class="kicker">Nama dia</div><div class="big" id="gbName" style="margin-top:24px">Greyfriars<br/>Bobby</div><span class="rule"></span>', cls="title band", style="top:290px")
 # s06 skye polaroid
-el("polSkye", 19.85, 24.7, '<div class="polaroid" style="position:relative;width:760px;height:700px"><img src="assets/photos/skye.jpg" style="object-position:40% 50%"/><div class="cap">Skye Terrier</div></div>',
-   cls="", style="left:160px;top:380px;", z=660)
+el("polSkye", 20.6, 24.7, '<div class="polaroid" style="position:relative;width:500px;height:470px"><img src="assets/photos/skye.jpg" style="object-position:40% 50%"/><div class="cap">Skye Terrier</div></div>',
+   cls="", style="left:70px;top:170px;", z=660)
 el("chip1800", w(56) - 0.1, 24.7, '<span class="chip">BAKA SKYE TERRIER</span><span class="chip">SEKITAR 1800-AN</span>', style="top:1180px")
 # s07 old photo caption + name card
 el("polOld", 24.8, 28.95, '<div class="polaroid" style="position:relative;width:620px;height:860px"><img src="assets/photos/bobby_old.jpg" style="filter:sepia(.4) contrast(1.1)"/><div class="cap"><i>gambar lama · dipercayai Bobby</i></div></div>', cls="", style="left:230px;top:430px;", z=660)
 el("nameJG", w(72) - 0.1, 28.97, '<div class="kicker">Tuan Bobby</div><div class="mid" style="margin-top:18px">John Gray</div><span class="rule"></span>', style="top:300px")
 el("polis", w(80) - 0.4, 32.3, '<div class="kicker">Anggota</div><div class="mid" style="margin-top:18px">Polis Edinburgh</div>', style="top:330px")
 # s09 kirkyard tag + dip
-el("tagGK", w(92) - 0.1, 39.9, '<span class="pin"></span><div>Greyfriars Kirkyard<small>Tanah perkuburan bersejarah</small></div>', cls="tag", style="top:300px")
+el("tagGK", w(92) - 0.1, 37.9, '<span class="pin"></span><div>Greyfriars Kirkyard<small>Tanah perkuburan bersejarah</small></div>', cls="tag", style="top:300px")
 el("rip", 33.0, 36.0, '<div class="ital">Sampailah satu hari…</div>', style="top:420px")
 # s10
 el("tahun", w(112) - 0.2, 46.0, '<div class="ital" style="font-size:78px">bertahun-tahun…</div>', style="top:420px")
@@ -232,8 +237,8 @@ el("vf", 75.5, 80.3, '<div class="vf" style="position:absolute;inset:0"><i></i><
 # outro words
 el("o1", w(213) - 0.1, w(214) - 0.05, '<div class="mid">Bangunan</div>', cls="title band", style="top:340px")
 el("o2", w(214) - 0.05, w(217) - 0.05, '<div class="mid">Gunung</div>', cls="title band", style="top:340px")
-el("o3", w(217) - 0.05, 85.3, '<div class="mid">Tempat cantik</div>', cls="title band", style="top:340px")
-el("endCard", 85.4, TOTAL, '<div class="kicker">Inilah menariknya travel</div><div class="mid" style="margin-top:30px;font-size:80px">Kenal sejarah<br/>&amp; cerita<br/>sesebuah negara.</div><span class="rule"></span>', style="top:520px")
+el("o3", w(217) - 0.3, 85.6, '<div class="mid">Tempat cantik</div>', cls="title band", style="top:340px")
+el("endCard", 85.7, TOTAL, '<div class="kicker">Inilah menariknya travel</div><div class="mid" style="margin-top:30px;font-size:80px">Kenal sejarah<br/>&amp; cerita<br/>sesebuah negara.</div><span class="rule"></span>', style="top:520px")
 
 # --- captions
 CAPS = chunks()
